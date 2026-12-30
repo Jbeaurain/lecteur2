@@ -1,12 +1,13 @@
 {
- "code": 26,
- "name": "5.3",
- "file": "Lecteur2-5.3.apk",
- "size": 15217659,
- "sha256": "4bc806a3ba86ff6cc130226d989733c83df8f61cefdfdb39ff35939ee261b515",
+ "code": 27,
+ "name": "5.4",
+ "file": "Lecteur2-5.4.apk",
+ "size": 15221755,
+ "sha256": "a019185e60ecfdc301149d040368b0f046d0b4a6d944d44614dd980fdb80baa6",
  "changes": [
-  "Serveur qui s'arrête en plein film : l'app le relance au bout d'une à deux secondes, au lieu de dix",
-  "Avancer de 15 secondes dans un épisode ne bloque plus la lecture",
-  "Téléchargements plus rapides quand le serveur s'arrête souvent"
+  "Chaînes en direct : quand le serveur s'arrête d'envoyer, l'app se reconnecte plus tôt, le plus souvent avant que l'image ne se fige",
+  "Avancer ou reculer de 15 secondes : plus rapide, et plus près de l'endroit voulu",
+  "Vidéos à 60 images par seconde : l'écran s'y accorde à coup sûr",
+  "Film téléchargé : ses sous-titres sont toujours proposés, même trouvés juste après la fin"
  ]
 }
