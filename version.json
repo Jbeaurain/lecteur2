@@ -1,11 +1,12 @@
 {
- "code": 25,
- "name": "5.2",
- "file": "Lecteur2-5.2.apk",
- "size": 15213563,
- "sha256": "87cb588f276f68d515f207c6feaca19f9b65cb0cad79f897ce7db8cd8f605b2d",
+ "code": 26,
+ "name": "5.3",
+ "file": "Lecteur2-5.3.apk",
+ "size": 15217659,
+ "sha256": "4bc806a3ba86ff6cc130226d989733c83df8f61cefdfdb39ff35939ee261b515",
  "changes": [
-  "Lecture plus fluide : l'écran s'accorde aux images par seconde de chaque vidéo",
-  "Diagnostic : il dit aussi la fréquence de l'écran"
+  "Serveur qui s'arrête en plein film : l'app le relance au bout d'une à deux secondes, au lieu de dix",
+  "Avancer de 15 secondes dans un épisode ne bloque plus la lecture",
+  "Téléchargements plus rapides quand le serveur s'arrête souvent"
  ]
 }
