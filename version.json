@@ -1,0 +1,12 @@
+{
+ "code": 24,
+ "name": "5.1",
+ "file": "Lecteur2-5.1.apk",
+ "size": 15213563,
+ "sha256": "ff5261ad49999e8c7e9332579c59b31bce2f4ea41da90f879eccb2e3349c8520",
+ "changes": [
+  "Favoris et reprises communs entre tes appareils, sur le même Wi-Fi ou partage de connexion",
+  "Connexion d'un nouvel appareil en scannant un QR code",
+  "Bouton « Mettre à jour » dans l'app"
+ ]
+}
