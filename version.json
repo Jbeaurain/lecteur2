@@ -1,12 +1,11 @@
 {
- "code": 24,
- "name": "5.1",
- "file": "Lecteur2-5.1.apk",
+ "code": 25,
+ "name": "5.2",
+ "file": "Lecteur2-5.2.apk",
  "size": 15213563,
- "sha256": "ff5261ad49999e8c7e9332579c59b31bce2f4ea41da90f879eccb2e3349c8520",
+ "sha256": "87cb588f276f68d515f207c6feaca19f9b65cb0cad79f897ce7db8cd8f605b2d",
  "changes": [
-  "Favoris et reprises communs entre tes appareils, sur le même Wi-Fi ou partage de connexion",
-  "Connexion d'un nouvel appareil en scannant un QR code",
-  "Bouton « Mettre à jour » dans l'app"
+  "Lecture plus fluide : l'écran s'accorde aux images par seconde de chaque vidéo",
+  "Diagnostic : il dit aussi la fréquence de l'écran"
  ]
 }
