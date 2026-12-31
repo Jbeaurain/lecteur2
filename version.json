@@ -1,13 +1,12 @@
 {
- "code": 28,
- "name": "5.5",
- "file": "Lecteur2-5.5.apk",
- "size": 15242235,
- "sha256": "22808857dc2142b914d64de1a274c8338ed6e08219514d1662f703c190b9fa14",
+ "code": 29,
+ "name": "5.6",
+ "file": "Lecteur2-5.6.apk",
+ "size": 15266811,
+ "sha256": "3d0b4a4d25d7d62cb81622f8cffc4dfa17c8be2f51edaf2b45d0e3f30a51d426",
  "changes": [
-  "« Passer le générique » dans les séries, dès le deuxième épisode regardé",
-  "« Épisode suivant » dès le générique de fin ; s'il reste une scène après, le bouton y mène",
-  "« Chaîne d'avant » : un appui ramène à la dernière chaîne regardée",
-  "Sauts : l'image ne reste plus bloquée quand on tombe juste avant un passage déjà chargé"
+  "Direct : mets une chaîne en pause, recule de 15 secondes ou remonte plus loin, puis « Direct » pour revenir à l'antenne",
+  "La pause tient une demi-heure même si tu quittes l'app ou éteins l'écran",
+  "Rappels : le rond à côté d'une chaîne, un programme, puis « Me prévenir »"
  ]
 }
