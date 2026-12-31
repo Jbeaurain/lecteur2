@@ -1,15 +1,11 @@
 {
- "code": 33,
- "name": "5.7.2",
- "file": "Lecteur2-5.7.2.apk",
- "size": 15418363,
- "sha256": "8d4277fe5d2eb505478140cda2ac33b8f368529a69590ba38e5f43373cac04ef",
+ "code": 34,
+ "name": "5.8",
+ "file": "Lecteur2-5.8.apk",
+ "size": 15500283,
+ "sha256": "589d023ccd0652170993bbcd08a0523bfdc24bacd121364f67a154646b26f4df",
  "changes": [
-  "Sauts : + et − 15 secondes presque instantanés, et un départ plus rapide pour les grands sauts",
-  "Corrigé : l'erreur « castButton is not defined » au lancement",
-  "Corrigé : la mise à jour proposée alors qu'elle est déjà installée",
-  "Regarder sur la télé (Chromecast) et depuis un ordinateur du même Wi-Fi",
-  "En VF, plus aucun sous-titre ne s'affiche tout seul",
-  "Chaînes : une petite coupure ne fige plus l'image"
+  "Regarder sur un décodeur Orange ou Sosh, et sur les télés sans Chromecast (DLNA, sans sous-titres)",
+  "« Continuer ici » reprend au bon endroit un film lancé directement sur la télé"
  ]
 }
