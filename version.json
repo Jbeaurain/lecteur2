@@ -1,13 +1,13 @@
 {
- "code": 27,
- "name": "5.4",
- "file": "Lecteur2-5.4.apk",
- "size": 15221755,
- "sha256": "a019185e60ecfdc301149d040368b0f046d0b4a6d944d44614dd980fdb80baa6",
+ "code": 28,
+ "name": "5.5",
+ "file": "Lecteur2-5.5.apk",
+ "size": 15242235,
+ "sha256": "22808857dc2142b914d64de1a274c8338ed6e08219514d1662f703c190b9fa14",
  "changes": [
-  "Chaînes en direct : quand le serveur s'arrête d'envoyer, l'app se reconnecte plus tôt, le plus souvent avant que l'image ne se fige",
-  "Avancer ou reculer de 15 secondes : plus rapide, et plus près de l'endroit voulu",
-  "Vidéos à 60 images par seconde : l'écran s'y accorde à coup sûr",
-  "Film téléchargé : ses sous-titres sont toujours proposés, même trouvés juste après la fin"
+  "« Passer le générique » dans les séries, dès le deuxième épisode regardé",
+  "« Épisode suivant » dès le générique de fin ; s'il reste une scène après, le bouton y mène",
+  "« Chaîne d'avant » : un appui ramène à la dernière chaîne regardée",
+  "Sauts : l'image ne reste plus bloquée quand on tombe juste avant un passage déjà chargé"
  ]
 }
