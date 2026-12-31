@@ -1,15 +1,14 @@
 {
- "code": 31,
- "name": "5.7",
- "file": "Lecteur2-5.7.apk",
+ "code": 32,
+ "name": "5.7.1",
+ "file": "Lecteur2-5.7.1.apk",
  "size": 15418363,
- "sha256": "ce51ecf8b8ac1b776db56ea6eb7e170f836b98c8f53e88e7b617259f4829ede1",
+ "sha256": "9a384dec84b8be73111d45b78fca3487b8f23750af62d652a57bd4b275183389",
  "changes": [
-  "Regarder sur la télé : touche l'icône de diffusion, sur l'accueil, une fiche ou dans le lecteur, puis choisis ta télé",
-  "Version Web : en bas de l'accueil, pour regarder depuis un ordinateur ou une tablette du même Wi-Fi",
+  "Corrigé : l'erreur « castButton is not defined » au lancement",
+  "Corrigé : la mise à jour proposée alors qu'elle est déjà installée",
+  "Regarder sur la télé (Chromecast) et depuis un ordinateur du même Wi-Fi",
   "En VF, plus aucun sous-titre ne s'affiche tout seul",
-  "Chaînes : une petite coupure ne fige plus l'image, et la première image arrive plus tôt",
-  "Wi-Fi : moins d'attente avant chaque lecture et chaque saut",
-  "Tester ma connexion, en bas de l'accueil"
+  "Chaînes : une petite coupure ne fige plus l'image"
  ]
 }
