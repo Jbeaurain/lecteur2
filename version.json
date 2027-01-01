@@ -1,11 +1,11 @@
 {
- "code": 34,
- "name": "5.8",
- "file": "Lecteur2-5.8.apk",
- "size": 15500283,
- "sha256": "589d023ccd0652170993bbcd08a0523bfdc24bacd121364f67a154646b26f4df",
+ "code": 35,
+ "name": "5.8.1",
+ "file": "Lecteur2-5.8.1.apk",
+ "size": 15504379,
+ "sha256": "80bcf49417b46baaf3a0b04e380970374dd75aed9ae7cbf5fd2f7f7f01019427",
  "changes": [
-  "Regarder sur un décodeur Orange ou Sosh, et sur les télés sans Chromecast (DLNA, sans sous-titres)",
-  "« Continuer ici » reprend au bon endroit un film lancé directement sur la télé"
+  "Décodeur Orange ou Sosh : corrige des films qui n'avaient que le son, sans l'image",
+  "Le décodeur patiente quand le serveur est lent, au lieu de couper"
  ]
 }
